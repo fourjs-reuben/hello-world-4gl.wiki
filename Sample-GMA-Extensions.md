@@ -24,7 +24,7 @@ Java may also be used to extend the GMA front-end with user-defined front-calls.
 
 This howto is a complement to the documentation on howto implement GMA extensions for activity and front-call, both requiring to built custom GMA packages.
 
-The sample used can be downloaded [here](https://intranet.4js.com/fourjs/files/index.php?page=viewfile&filepath=/users/USA/lg/public/samples/gma-extension-packaging.zip).
+The sample used can be downloaded [here](https://intranet.4js.com/fourjs/files/index.php?page=viewfile&filepath=/users/USA/lg/public/samples/gma-extension-packaging.zip).  (Note: We would normally reference a github repository)
 
 # Environment
 * GMA CCR 1.10.08 or newer
