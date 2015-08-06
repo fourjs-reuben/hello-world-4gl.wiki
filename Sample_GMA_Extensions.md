@@ -131,17 +131,16 @@ copy/merge directory <root>/extension-sources/extension in directory <root>/exte
 
 in Android Studio (might take a while), open an existing android project: directory <root>/extension-project/gma-extension-project
 
-in the Project vertical panel, open testapp->java->gmaextension.gmaextension->TestActivity
-   add "import mygma.extension.MyCustomActivity;"
-   add "import mygma.extension.MyCustomFrontcall;”
+in the Project vertical panel, 
+* open testapp->java->gmaextension.gmaextension->TestActivity
+* add "import mygma.extension.MyCustomActivity;"
+* add "import mygma.extension.MyCustomFrontcall;”
 
 ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0929.png)
 
-uncomment the code for startActivity
-
-uncomment code to Instantiate your custom function frontcall
-
-Replace with 'MyFunctionCall' with 'MyCustomFrontcall'
+* uncomment the code for startActivity
+* uncomment code to Instantiate your custom function frontcall
+* Replace with 'MyFunctionCall' with 'MyCustomFrontcall'
 
 ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0933.png)
 
@@ -152,26 +151,24 @@ In overflow action, choose "Run Activity". It shows a "Quit" button. Click on "Q
 ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0943.png)
 
 Problem encountered during this step:
-
-Execution failed for task ':testapp:packageDebug'.> Failed to read key from keystore => Solution was to delete ~/.android/debug.keytore, restart Android Studio and let it recreate a new one
-
-FourJs java libraries not found => Build Menu, Clean project
+* Execution failed for task ':testapp:packageDebug'.> Failed to read key from keystore => Solution was to delete ~/.android/debug.keytore, restart Android Studio and let it recreate a new one
+* FourJs java libraries not found => Build Menu, Clean project
 
 build the extension in release mode
-   in vertical bottom tab "Build Variants", change "extension" and "testapp" from "debug" to "release" mode
-   in menu select Build->"Make Project"
+* in vertical bottom tab "Build Variants", change "extension" and "testapp" from "debug" to "release" mode
+* in menu select Build->"Make Project"
 
 ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0946.png)
 
 in directory <root>/extension-project/gma-extension-project/extension/build/outputs/scaffolding
-   copy new fjs-gma-.*-scaffolding.zip in <root>/extension-packages directory
-   unzip this new fjs-gma-.*-scaffolding.zip in <root>/extension-scaffolding directory
+* copy new fjs-gma-.*-scaffolding.zip in <root>/extension-packages directory
+* unzip this new fjs-gma-.*-scaffolding.zip in <root>/extension-scaffolding directory
 
 in directory <root>/extension-scaffolding, from a Studio / Tools / Genero Tools / Genero Workplace console do command:
-   gradlew build
-   copy the new fj-gma-* apk from <root>/extension-scaffolding/app/build/outputs/apk to <root>/extension-packages. This directory now contains 2 apk's and one scaffolding zip file
+* gradlew build
+* copy the new fj-gma-* apk from <root>/extension-scaffolding/app/build/outputs/apk to <root>/extension-packages. This directory now contains 2 apk's and one scaffolding zip file
 
 use GM application in <root>/extension-4gl to test the extension
-   in GM configuration, change GMADIR environment variable to <root>/extension-packages
-   build, deploy and test your application, you should see the same result as for the testapp java sample
+* in GM configuration, change GMADIR environment variable to <root>/extension-packages
+* build, deploy and test your application, you should see the same result as for the testapp java sample
 
