@@ -10,6 +10,8 @@ This is my first wiki inside GitHub.  This page will contain experiments of wiki
 
 _Italic_
 
+~~Scratch this.~~
+
 * Bullet
 * Bullet
 * Bullet
@@ -17,6 +19,13 @@ _Italic_
 1. List
 1. List 
 1. List
+
+
+`Quoted text  `
+`Line 1  `
+`Line 2  `
+`Line 3 ` 
+
 
 
 
@@ -77,3 +86,6 @@ Table
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
+
+
