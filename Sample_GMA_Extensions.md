@@ -1,7 +1,7 @@
 ### Table of Contents
-* [Quick Summary][]
-* [Environment][]
-* [Step by Step process][]
+* [Quick Summary](#quick_summary)
+* [Environment](#environment)
+* [Step by Step process](#step_by_step_process)
 
 # Quick Summary
 On Android™ devices running GMA apps, the Genero language can be extended with the Java interface.
