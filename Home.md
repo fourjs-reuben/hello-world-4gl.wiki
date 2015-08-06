@@ -21,7 +21,7 @@ _Italic_
 
 
 
-A link to a second page
+[A link to a second page](https://github.com/fourjs-reuben/hello-world-4gl/wiki/SecondPage)
 
 Inline code `CALL xyz()` example
 
