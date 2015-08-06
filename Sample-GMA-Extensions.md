@@ -129,7 +129,7 @@ public class MyCustomFrontcall implements IFunctionCall {
   * open testapp->java->gmaextension.gmaextension->TestActivity  
   * add "import mygma.extension.MyCustomActivity;"  
   * add "import mygma.extension.MyCustomFrontcall;”    
-  ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0929.png)  
+  ![](images/2015-07-08_0929.png)  
   * uncomment the code for startActivity  
   * uncomment code to Instantiate your custom function frontcall  
   * Replace with 'MyFunctionCall' with 'MyCustomFrontcall'    
