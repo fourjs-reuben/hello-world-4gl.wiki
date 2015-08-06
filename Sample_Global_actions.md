@@ -1,3 +1,5 @@
+Another sample wiki page
+
 # Global Actions
 ## Introduction
 Ever want to have the same action available in every dialog statement? The prime example is a a Help->About TopMenu option that is fairly standard in most Windows applications. Other examples include help functionality, wizards, debugging tools, as well as an ON IDLE timeout, that you want available throughout your application, but you don't want to have to manually code them into every 4gl dialog statement.
