@@ -1,0 +1,1 @@
+A second page on my hello world wiki
