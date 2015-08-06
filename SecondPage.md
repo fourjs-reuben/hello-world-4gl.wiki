@@ -1,1 +1,1 @@
-A second page on my hello world wiki
+A second page on my hello world wiki that exists to be linked to from the first
