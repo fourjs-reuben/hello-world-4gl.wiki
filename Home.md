@@ -87,5 +87,10 @@ Table
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
+Linking to an [anchor](#anchor)
+Linking to an [anchor with space](#anchor-with-space) 
+## Anchor
+## Anchor with space
+
 
 
