@@ -133,17 +133,17 @@ public class MyCustomFrontcall implements IFunctionCall {
   * uncomment the code for startActivity  
   * uncomment code to Instantiate your custom function frontcall  
   * Replace with 'MyFunctionCall' with 'MyCustomFrontcall'    
-  ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0933.png)  
+  ![](images/2015-07-08_0933.png)  
   test that your app is working in Android (green arrow / run testapp). If an Android emulator is not already started, choose to start a new one
   In overflow action, choose "Run Activity". It shows a "Quit" button. Click on "Quit" closes the activity.  
-  ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0943.png)  
+  ![](images/2015-07-08_0943.png)  
   Problem encountered during this step:
   * Execution failed for task ':testapp:packageDebug'.> Failed to read key from keystore => Solution was to delete ~/.android/debug.keytore, restart Android Studio and let it recreate a new one
   * FourJs java libraries not found => Build Menu, Clean project
 6. build the extension in release mode
   * in vertical bottom tab "Build Variants", change "extension" and "testapp" from "debug" to "release" mode
   * in menu select Build->"Make Project"  
-  ![](https://intranet.4js.com/fourjs/uploads/modules/wiki/2015-07-08_0946.png)  
+  ![](images/2015-07-08_0946.png)  
 7. in directory <root>/extension-project/gma-extension-project/extension/build/outputs/scaffolding
   * copy new fjs-gma-.*-scaffolding.zip in <root>/extension-packages directory
   * unzip this new fjs-gma-.*-scaffolding.zip in <root>/extension-scaffolding directory
@@ -153,4 +153,3 @@ public class MyCustomFrontcall implements IFunctionCall {
 9. use GM application in <root>/extension-4gl to test the extension
   * in GM configuration, change GMADIR environment variable to <root>/extension-packages
   * build, deploy and test your application, you should see the same result as for the testapp java sample
-
