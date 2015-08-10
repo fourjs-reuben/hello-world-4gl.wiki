@@ -1,6 +1,6 @@
 A page created to analyse issues using the Wiki with a real-live toolkit example from Laurent
   
-Issues I have to figure out,  
+Issues I have to figure out...  
 1. how to carry out numbered instructions across a code sample, note how numbering starts at 1 after each code sample  
 2. also need to get syntax highlighting for our code extensions  
 3. the wiki page area is one flat directory.  If we needed any structure it would have to be via naming convention  
