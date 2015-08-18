@@ -3,7 +3,7 @@ Currently Genero Studio supports Subversion, and with a name like GitHub suggest
 
 However GitHub actually supports the use of SubVersion Clients https://help.github.com/articles/support-for-subversion-clients/, so it is possible to use the Genero Studio source code management features with GitHub.
 
-Checkout
+## Checkout
 
 1. Browse to the repository page on GitHub and copy the HTTPS clone URL:
 
